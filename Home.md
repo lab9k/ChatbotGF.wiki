@@ -3,7 +3,8 @@ Welcome to the ChatbotGF wiki!
 The persistent menu:
 
 
-`{
+```json
+{
   "persistent_menu":[
     {
       "locale":"default",
@@ -56,4 +57,5 @@ The persistent menu:
 	]
     }
     ]
-}`
+}
+```
