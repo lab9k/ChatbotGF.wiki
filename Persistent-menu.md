@@ -71,4 +71,9 @@ Each **locale** have a *call_to_actions* list which contains the buttons, if you
 
 ### Payloads and Urls
 
-We have buttons that refer to website and buttons that send us message so we can handle them. We have opted to make our bot i18n (without storing any data of the users) so though to add the language in the payload, we have a class that convert this payload in a list of string, the first element is to define which method get called, the second is a value for a message or a bool like we did at toilet, third is the language(we have Dutch, English and Ghents it's a locale dialect)
+3 Buttons
+* Url buttons that refer to website(like our policy)
+* Nested buttons that opens a new window with more buttons
+* Payload buttons that send us message so we can handle them
+
+We have opted to make our bot i18n (without storing any data of the users) so though to add the language in the payload, we have a class that convert this payload in a list of string, the first element is to define which method get called, the second is a value for a message or a bool like we did at toilet, third is the language(we have Dutch, English and Ghents it's a locale dialect)
