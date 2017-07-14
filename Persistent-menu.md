@@ -1,6 +1,7 @@
-## In order to give our users maximal possibilities, we have added a Persistent menu
 
+In order to give our users maximal possibilities, we have added a Persistent menu
 
+## The menu in JSON
 ```json
 {
   "persistent_menu":[
