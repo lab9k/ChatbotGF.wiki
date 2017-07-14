@@ -66,4 +66,9 @@ If you want to find out what your token is you can locate it at [My facebook app
 
 ## JSON file explained
 
-The **persistent menu** is a list, we only have one element(locale), our locale is default but if you want to make it i18n you can make a ``` "locale": "en_US" ``` with of course the extra information 
+The **persistent menu** is a list, we only have one element(locale), our locale is default but if you want to make it i18n you can make a ``` "locale": "en_US" ``` with of course the extra information.
+Each **locale** have a *call_to_actions* list which contains the buttons, if you want the specific information I would recommend you to visit [Facebook Persistent Menu](https://developers.facebook.com/docs/messenger-platform/messenger-profile/persistent-menu).
+
+### Payloads and Urls
+
+We have buttons that refer to website and that send us message so we can handle them.  
