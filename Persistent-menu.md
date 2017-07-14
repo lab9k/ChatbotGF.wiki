@@ -1,10 +1,10 @@
-In order to give our users maximal possibilities, we have added a Persistent menu, in the next paragraph you can find the code we have used to make the menu. We used an application like Postman to send a POST(only one time) to 
+In order to give our users maximal possibilities, we have added a Persistent menu, in the next paragraph you can find the code we used to make the menu. We used an application like Postman to send a POST(only one time) to 
 
 > https://graph.facebook.com/v2.6/me/messenger_profile?access_token=<your_token>
 
 If you want to find out what your token is you can locate it at [My facebook app](https://developers.facebook.com/apps/) after you linked your bot with a certian Facebook page.
 
-> You need to have a Get Started button before you can add a menu
+> You need to have a *Get Started* button before you can add a menu
 
 ## The menu in JSON
 ```json
