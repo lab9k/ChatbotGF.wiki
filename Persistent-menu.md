@@ -2,7 +2,7 @@ In order to give our users maximal possibilities, we have added a Persistent men
 
 > https://graph.facebook.com/v2.6/me/messenger_profile?access_token=<your_token>
 
-If you want to find out what your token is you can locate it at [https://developers.facebook.com/apps/] after you linked your bot with a certian Facebook page.
+If you want to find out what your token is you can locate it at [My facebook app](https://developers.facebook.com/apps/) after you linked your bot with a certian Facebook page.
 
 > You need to have a Get Started button before you can add a menu
 
