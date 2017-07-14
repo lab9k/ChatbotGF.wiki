@@ -1,8 +1,7 @@
 Welcome to the ChatbotGF wiki!
 
 
-The following week we party, so we've built this digital assistant to guide us to the best concerts and events. Come over and be among the very early adopters. 
-
+The following week we party, so we've built this digital assistant to guide us to the best concerts and events. 
 ___
 
 ## External features
@@ -13,6 +12,6 @@ We used an application like Postman to send a POST(only one time) to
 
 > https://graph.facebook.com/v2.6/me/messenger_profile?access_token=<your_token>
 
-If you want to find out what your token is you can locate it at [My facebook app](https://developers.facebook.com/apps/) after you linked your bot with a certian Facebook page.
+If you want to find out what your token is you can locate it at [My facebook app](https://developers.facebook.com/apps/) after you linked your bot with a certain Facebook page.
 
-
+___
