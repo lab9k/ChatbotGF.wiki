@@ -1,4 +1,4 @@
-It is always nice to see a message or a description before you start with the bot, in this case we made a Greeting message for the user, everything from here on is analog to [Persistent menu](https://github.com/lab9k/ChatbotGF/wiki/Persistent-menu) and get Started button
+It is always nice to see a message or a description before you start with the bot, in this case we made a Greeting message for the user, everything from here on is analog to [Persistent menu](https://github.com/lab9k/ChatbotGF/wiki/Persistent-menu) and [Get Started button](https://github.com/lab9k/ChatbotGF/wiki/Get-Started-button)
 
 ## The JSON 
 ```json
