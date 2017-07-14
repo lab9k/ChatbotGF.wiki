@@ -16,5 +16,5 @@ Everything from here on is analog to [Persistent menu](https://github.com/lab9k/
 
 ## JSON file explained
 
-**Greeting message** is yet another list with locales and extra information(in this case text). Luckily Facebook do the most work for us, all they need is a list and they convert it to an amazing site.
+You have to specifies the type, else Facebook don't know what to do, of course you have to say what the domain is and the type(add or remove) more at [Whitelisting Domain](https://developers.facebook.com/docs/messenger-platform/thread-settings/domain-whitelisting)
 
