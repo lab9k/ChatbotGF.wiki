@@ -6,7 +6,7 @@
 # External features
 
 
-# Commands and buttons
+# Commands/buttons
 
 [Location](https://github.com/lab9k/ChatbotGF/wiki/Location)
 
