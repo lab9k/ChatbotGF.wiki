@@ -1,6 +1,6 @@
 # What is it?
 
-* uitleg
+The bot is a "search engine" for the Gentse Feesten, we have tried to make it as easy as possible for the users by adding buttons and several suggestions. We have limited the maximum options of text input so the user can't lose his way in the labyrinth. Beneath this you have all the possible commands and more.
 
 ## User commands
 
