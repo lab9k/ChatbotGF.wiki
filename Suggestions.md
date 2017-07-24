@@ -1,0 +1,3 @@
+# Suggestions
+
+These are the bottom/start of the conversation. Whenever someone types a nonsense word we respond that we don't understand them and ask them if they want to search on a location, just a small suggestion, if you want to make it bigger and better you can add multiple respond, same thing happen when their is nothing to do at a place or at a certain time. The start of the conversation is the get started message that explain a little bit of the bot. 
