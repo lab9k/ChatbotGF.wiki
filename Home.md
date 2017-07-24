@@ -1,7 +1,7 @@
 Welcome to the ChatbotGF wiki!
 
 
-The following week we party, so we've built this digital assistant to guide us to the best concerts and events. Want to know how you can use it? Go to our [User manual](link)
+The following week we party, so we've built this digital assistant to guide us to the best concerts and events. Want to know how you can use it? Go to our [User manual](https://github.com/lab9k/ChatbotGF/wiki/User-manual)
 
 
 ## External features
