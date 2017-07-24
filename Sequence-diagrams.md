@@ -6,3 +6,4 @@ This diagram illustrates the postback method in the MessengerController class, a
 When the Messengerbot sends a message, the postback method will be activated. Depending on the sort of message (just text, containing attachements, containing payload ...) it will be handled in another way.
 
 ![Sequence A](https://github.com/lab9k/ChatbotGF/blob/master/Documentation/Sequence%20A.png)
+[Full Size](https://github.com/lab9k/ChatbotGF/blob/master/Documentation/Sequence%20A.png)
