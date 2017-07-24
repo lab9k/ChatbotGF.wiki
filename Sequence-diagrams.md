@@ -4,3 +4,5 @@ In this section, multiple sequence diagrams are added to show the working of the
 This diagram illustrates the postback method in the MessengerController class, a sort of general class that recieves all the postback messages, makes them as uniform as possible and redirects them if necessary. 
 
 When the Messengerbot sends a message, the postback method will be activated. Depending on the sort of message (just text, containing attachements, containing payload ...) it will be handled in another way.
+
+![Sequence A](https://github.com/lab9k/ChatbotGF/blob/master/Documentation/Sequence%20A.png)
