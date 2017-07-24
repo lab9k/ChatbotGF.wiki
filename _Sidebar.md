@@ -3,6 +3,10 @@
 
 [User Manual](https://github.com/lab9k/ChatbotGF/wiki/User-manual)
 
+# Diagrams
+
+[Sequence diagrams](https://github.com/lab9k/ChatbotGF/wiki/Sequence-diagrams)
+
 # External features
 
 [Persistent menu](https://github.com/lab9k/ChatbotGF/wiki/Persistent-menu)
