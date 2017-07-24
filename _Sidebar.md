@@ -5,6 +5,13 @@
 
 # External features
 
+[Persistent menu](https://github.com/lab9k/ChatbotGF/wiki/Persistent-menu)
+
+[Get Started button](https://github.com/lab9k/ChatbotGF/wiki/Get-Started-button)
+
+[Domain Whitelisting](https://github.com/lab9k/ChatbotGF/wiki/Domain-Whitelisting)
+
+[Greeting message](https://github.com/lab9k/ChatbotGF/wiki/Greeting-message)
 
 # Commands/buttons
 
