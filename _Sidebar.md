@@ -7,6 +7,8 @@
 
 [Sequence diagrams](https://github.com/lab9k/ChatbotGF/wiki/Sequence-diagrams)
 
+[Deployment diagrams](https://github.com/lab9k/ChatbotGF/wiki/Deployment-diagrams)
+
 # External features
 
 [Persistent menu](https://github.com/lab9k/ChatbotGF/wiki/Persistent-menu)
