@@ -10,3 +10,5 @@
 * [Language](https://github.com/lab9k/ChatbotGF/wiki/Language)
 * [Plain text](https://github.com/lab9k/ChatbotGF/wiki/Plain-text)
 * [Menu](https://github.com/lab9k/ChatbotGF/wiki/Persistent-menu)
+* [Generic Carousel](https://github.com/lab9k/ChatbotGF/wiki/Generic-carousel)
+* [Suggestions](https://github.com/lab9k/ChatbotGF/wiki/Suggestions)
