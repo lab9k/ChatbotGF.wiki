@@ -1,0 +1,3 @@
+# Language
+
+It's always nice when you can use an app in your own language or even dialect. So we have our own way to make it possible, without saving anything from a user in a database. Each button does the same it only change the language, to move further on we let you restart, with the language you want. The bot start in Gents because it's made by Ghent for Ghent and it's always nice to have a little special touch.
