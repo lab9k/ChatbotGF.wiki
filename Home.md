@@ -6,7 +6,7 @@ Every year in July we party, so we've built this digital assistant to guide us t
 
 ## External features
 
-In the following pages you can find all the external features we have used on our bot. Every time you have to do the same.
+Our bot has difference external features like a menu to add those we have to do it a little bit difference. Every time you have to do the same. You can find our external features in the sidebar.
 
 We used an application like Postman to send a POST(only one time) to 
 
