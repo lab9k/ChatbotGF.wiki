@@ -8,6 +8,11 @@ When the Messengerbot sends a message, the postback method will be activated. De
 ![Sequence A](https://github.com/lab9k/ChatbotGF/blob/master/Documentation/Sequence%20A.png)
 [Full Size](https://github.com/lab9k/ChatbotGF/blob/master/Documentation/Sequence%20A.png)
 
+## Sequence B
+![Sequence B](https://github.com/lab9k/ChatbotGF/blob/master/Documentation/sequence%20B.png)
+[Full Size](https://github.com/lab9k/ChatbotGF/blob/master/Documentation/sequence%20B.png)
+
 ## Sequence C
 ![Sequence C](https://github.com/lab9k/ChatbotGF/blob/master/Documentation/Sequence%20C.png)
 [Full Size](https://github.com/lab9k/ChatbotGF/blob/master/Documentation/Sequence%20C.png)
+
